@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #1c1914;
+  --muted: #6f6758;
+  --paper: #f4efe4;
+  --card: #fffaf1;
+  --line: #ddd4c2;
+  --knot: #0b6e6a;
+  --knot-deep: #085753;
+  --rope: #c46a2b;
+  --rope-soft: #f3dfc8;
+  --canvas: #12171c;
+  --gold: #d4b06a;
+  --shadow: 0 16px 40px rgba(28, 25, 20, 0.08);
+  --display: Charter, "Bitstream Charter", "Sitka Text", Georgia, serif;
+  --ui: ui-sans-serif, "Helvetica Neue", system-ui, sans-serif;
+  font-family: var(--ui);
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 8% -10%, #fff8ea 0, transparent 28%),
+    radial-gradient(circle at 100% 0%, #dce8e4 0, transparent 32%),
+    var(--paper);
+}
+
+button, input, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button { cursor: pointer; }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.86em;
+  background: var(--rope-soft);
+  padding: 0.05em 0.35em;
+  border-radius: 4px;
+}
+
+@media print {
+  :root {
+    --paper: #ffffff;
+    --canvas: #ffffff;
+    --ink: #111111;
+  }
+  body { background: #fff; }
+}
